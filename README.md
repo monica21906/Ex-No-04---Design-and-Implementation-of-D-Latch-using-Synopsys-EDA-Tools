@@ -27,9 +27,9 @@ The aim is to design, implement, and analyze a D Latch using Synopsys EDA tools,
     Create a new schematic cell view for the required CMOS complex gate.
     Select the required NMOS and PMOS transistors from the technology library based on the given Boolean expression.
     Connect the NMOS and PMOS transistors appropriately to implement the required pull-down and pull-up networks.
-    Connect the transistor gate terminals to the corresponding input signals.
+    Connect the transistor gate terminals to the corresponding input  signals.
     Connect the supply terminals to VDD and GND, ensuring that the bulk terminals are connected to the appropriate supply potentials.
-    Connect DC voltage sources (VDC) to provide the required supply voltage and pulse voltage sources (VPULSE) to apply the input signals.
+    Connect DC voltage sources (VDC) to provide the  required supply voltage and pulse voltage sources (VPULSE) to apply the input signals.
     Connect the output terminal to the common node of the pull-up and pull-down networks.
 ### 3. Simulation:
     Check the schematic for errors and verify the electrical connections.
